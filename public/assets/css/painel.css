@@ -1,0 +1,80 @@
+/* AMBAR | Dashboard e Relatório (área do administrador) */
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    font-family: Arial, sans-serif;
+    background: #542d16;
+    color: #3a1e0b;
+}
+
+a { color: inherit; }
+
+.painel-topo { background: #f5e7d5; padding: 12px 35px; }
+.painel-logo { display: inline-flex; flex-direction: column; text-decoration: none; color: #542d16; line-height: 1; }
+.painel-logo .logo__nome { font-family: Georgia, serif; font-size: 34px; letter-spacing: 3px; }
+.painel-logo .logo__sub { font-size: 12px; letter-spacing: 3px; margin-top: 4px; }
+.painel-logo .logo__img { height: 54px; width: auto; }
+
+.painel-pagina { max-width: 1180px; margin: 0 auto; padding: 36px 20px 20px; }
+
+/* Cartões de resumo */
+.cards-resumo { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-bottom: 28px; }
+.card-resumo { background: #fff; border-radius: 16px; padding: 18px 20px; min-height: 132px; }
+.card-resumo h2 { font-size: 14px; font-weight: 600; margin-bottom: 14px; }
+.card-resumo__valor { font-size: 26px; font-weight: 500; }
+.card-resumo__sub { margin-top: 12px; font-size: 12px; color: #8a6d57; }
+
+/* Painéis lado a lado */
+.paineis { display: grid; grid-template-columns: 1.2fr 1fr; gap: 16px; margin-bottom: 28px; }
+.painel-caixa { background: #fff; border-radius: 16px; padding: 18px 20px; }
+.painel-caixa__topo { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 14px; }
+.painel-caixa__topo h2 { font-size: 15px; font-weight: 600; }
+.botao-contorno { border: 1px solid #3a1e0b; padding: 4px 12px; font-size: 12px; text-decoration: none; background: #fff; }
+.botao-contorno:hover { background: #f5e7d5; }
+
+.lista-vendas { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+.lista-vendas li {
+    display: grid;
+    grid-template-columns: 1.6fr 1.2fr 1fr 1fr;
+    gap: 10px;
+    background: #ddd;
+    border-radius: 8px;
+    padding: 8px 12px;
+    font-size: 12px;
+}
+.lista-vendas li div { display: flex; flex-direction: column; }
+.lista-vendas small { color: #6b5545; font-size: 10px; }
+.lista-vendas strong small { display: inline; font-weight: 400; }
+
+.lista-estoque { list-style: none; display: flex; flex-direction: column; gap: 14px; font-size: 14px; margin: 8px 0 18px; }
+.lista-estoque li { display: flex; align-items: center; gap: 10px; }
+.lista-estoque strong { margin-left: auto; font-weight: 500; }
+.bolinha { width: 14px; height: 14px; border-radius: 50%; display: inline-block; }
+.bolinha--verde { background: #1fb15f; }
+.bolinha--amarela { background: #f4b942; }
+.bolinha--vermelha { background: #e5483b; }
+.total-moveis { display: flex; justify-content: space-between; padding-top: 12px; border-top: 1px solid #3a1e0b; font-size: 14px; }
+
+/* Tabelas */
+.tabela-caixa { background: #fff; border-radius: 12px; padding: 22px 26px; margin-bottom: 28px; }
+.tabela-caixa h2 { font-size: 16px; font-weight: 600; margin-bottom: 16px; }
+.tabela-rolagem { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+th, td { text-align: left; padding: 10px 12px; white-space: nowrap; }
+thead th { font-weight: 600; border-bottom: 1px solid #ddd; }
+tbody tr:nth-child(odd) td { background: #f3f0ec; }
+tfoot th { border-top: 1px solid #3a1e0b; padding-top: 14px; }
+.vazio { padding: 18px 0; color: #8a6d57; font-size: 14px; }
+.nota { margin-top: 12px; font-size: 12px; color: #8a6d57; }
+
+.painel-rodape { background: #f5e7d5; text-align: center; padding: 18px 20px; font-size: 14px; }
+
+@media (max-width: 900px) {
+    .cards-resumo { grid-template-columns: repeat(2, 1fr); }
+    .paineis { grid-template-columns: 1fr; }
+}
+@media (max-width: 520px) {
+    .cards-resumo { grid-template-columns: 1fr; }
+    .lista-vendas li { grid-template-columns: 1fr 1fr; }
+}

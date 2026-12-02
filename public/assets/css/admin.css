@@ -1,0 +1,285 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f3e3cf;
+    color: #542d16;
+}
+
+.topo {
+    background: #542d16;
+    padding: 15px 35px;
+    color: #f3e3cf;
+}
+
+.logo h1 {
+    font-family: Georgia, serif;
+    font-size: 38px;
+    font-weight: normal;
+    letter-spacing: 3px;
+}
+
+.logo span {
+    letter-spacing: 3px;
+    font-size: 13px;
+}
+
+.pagina {
+    min-height: calc(100vh - 90px);
+    margin: 0 18px 18px;
+    padding: 30px;
+    background: #f5e7d5;
+    border-radius: 0 0 15px 15px;
+}
+
+.titulo-pagina {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin-bottom: 35px;
+}
+
+.titulo-pagina span {
+    flex: 1;
+    height: 2px;
+    background: #542d16;
+}
+
+.titulo-pagina h2 {
+    font-family: Georgia, serif;
+    font-size: 21px;
+    font-weight: normal;
+}
+
+.formulario {
+    max-width: 850px;
+    margin: auto;
+}
+
+.bloco-formulario,
+.bloco-imagens {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    gap: 8px;
+    margin-bottom: 22px;
+    min-width: 0;
+}
+
+.campo label,
+.bloco-imagens h3 {
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.campo input,
+.campo select,
+.campo textarea {
+    width: 100%;
+    padding: 11px;
+    border: 1.5px solid #542d16;
+    background: white;
+    color: #542d16;
+    font-size: 15px;
+    border-radius: 0;
+}
+
+.campo textarea {
+    resize: vertical;
+}
+
+.linha-campos {
+    display: flex;
+    gap: 25px;
+}
+
+.bloco-imagens {
+    text-align: center;
+}
+
+.bloco-imagens h3 {
+    margin-bottom: 20px;
+}
+
+.area-upload {
+    min-height: 170px;
+    border: 2px solid #542d16;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    cursor: pointer;
+}
+
+.icone-camera {
+    font-size: 45px;
+}
+
+.area-upload small {
+    color: #80634e;
+}
+
+#imagens {
+    display: none;
+}
+
+#nome-arquivos {
+    margin-top: 12px;
+    font-size: 13px;
+}
+
+.acoes {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.acoes button {
+    background: #39200d;
+    color: #fff2df;
+    border: none;
+    border-radius: 10px;
+    padding: 16px 35px;
+    font-family: Georgia, serif;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+.acoes button:hover {
+    background: #704321;
+}
+
+.mensagem {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+@media (max-width: 650px) {
+    .pagina {
+        padding: 18px 12px;
+        margin: 0 8px 8px;
+    }
+
+    .linha-campos {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .titulo-pagina {
+        gap: 10px;
+    }
+
+    .titulo-pagina h2 {
+        font-size: 16px;
+    }
+
+    .bloco-formulario,
+    .bloco-imagens {
+        padding: 20px;
+    }
+}
+
+.preview-imagens {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 15px;
+}
+
+.miniatura-imagem {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 1px solid #c8b69e;
+}
+
+
+/* =====================================
+   GERENCIAR PRODUTOS
+===================================== */
+
+.gerenciar-produtos {
+    padding: 30px;
+    color: #3b3028;
+}
+
+.gerenciar-produtos h1 {
+    color: #5a3e2b;
+    margin-bottom: 10px;
+}
+
+.tabela-responsiva {
+    width: 100%;
+    overflow-x: auto;
+    margin-top: 25px;
+}
+
+.tabela-responsiva table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #fffaf3;
+}
+
+.tabela-responsiva th {
+    background-color: #5a3e2b;
+    color: white;
+    padding: 14px;
+    text-align: left;
+}
+
+.tabela-responsiva td {
+    padding: 12px;
+    border-bottom: 1px solid #e2d5c7;
+}
+
+.tabela-responsiva tr:hover {
+    background-color: #f5eadc;
+}
+
+.btn-editar,
+.btn-status,
+.btn-excluir {
+    display: inline-block;
+    padding: 8px 12px;
+    margin: 3px;
+    border: none;
+    border-radius: 5px;
+    text-decoration: none;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.btn-editar {
+    background-color: #d8c2a8;
+    color: #3b3028;
+}
+
+.btn-status {
+    background-color: #71805a;
+    color: white;
+}
+
+.btn-excluir {
+    background-color: #a64b3c;
+    color: white;
+}
+
+.btn-editar:hover,
+.btn-status:hover,
+.btn-excluir:hover {
+    opacity: 0.8;
+}
+
